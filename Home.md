@@ -24,16 +24,16 @@ dependencies {
 
 Sdk artifacts are available on jCenter, add `jcenter()` to your repositories.
 
-Initialize an Sdk instance in your dependency injection container or directly in your Application. You have to obtain a Client Id and API key, contact us at https://travel.sygic.com/b2b/api-key. In case you want to use only [Places module](Places) the API key is sufficient.
+Initialize an Sdk instance in your dependency injection container or directly in your Application. You have to obtain an API key and a Client Id, contact us at https://travel.sygic.com/b2b/api-key. In case you want to use only [Places module](Places) the API key is sufficient. Most of the modules require also the Client Id, see the specific modules.
 
 ```kotlin
 val sdk = Sdk(
 	applicationContext,
 	object : SdkConfig() {
-		override val clientId
-			get() = "your-client-id"
 		override val apiKey
 			get() = "your-api-key"
+		override val clientId
+			get() = "your-client-id"
 	}
 )
 ```

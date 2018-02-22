@@ -2,6 +2,7 @@
 
 See [session module api-doc](http://docs.sygictravelapi.com/android-sdk/master/com.sygic.travel.sdk.session.facade/-session-facade/index.html).
 
+Working with session module requires [enabled user-data](Home).
 
 ## Session Handling
 

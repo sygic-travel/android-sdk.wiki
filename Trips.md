@@ -2,6 +2,8 @@
 
 See [trips module api-doc](http://docs.sygictravelapi.com/android-sdk/master/com.sygic.travel.sdk.trips.facades/-trips-facade/index.html).
 
+Working with trips module requires [enabled user-data](Home).
+
 ### Architecture
 
 Trips module comes with two basic DTOs: [TripInfo](http://docs.sygictravelapi.com/android-sdk/master/com.sygic.travel.sdk.trips.model/-trip-info/index.html) and [Trip](http://docs.sygictravelapi.com/android-sdk/master/com.sygic.travel.sdk.trips.model/-trip/index.html). The `Trip` is a subtype of `TripInfo` and contains a `days` property of [`List<TripDay>`](http://docs.sygictravelapi.com/android-sdk/master/com.sygic.travel.sdk.trips.model/-trip-day/index.html) type. TripInfo entity representens partially loaded trip and Trip entity represents fully laoded trip. A trip day is represented by a `TripDay` entity, particular places in the day itinerary are represented by a `TripDayItem` entity.

@@ -2,6 +2,8 @@
 
 See [favorites module api-doc](http://docs.sygictravelapi.com/android-sdk/master/com.sygic.travel.sdk.favorites.facade/-favorites-facade/index.html).
 
+Working with favorites module requires [enabled user-data](Home).
+
 Favorites module provides simple storage for favorite place ids. This module is intended to be used with [Places module](Places). You can combine `getFavoritesPlaceIds` with `getPlacesDetailed` to fetch all users favorite places.
 
 ```kotlin
