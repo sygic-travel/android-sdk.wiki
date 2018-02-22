@@ -1,4 +1,4 @@
-*Places module provides an inerface for places searching, fetching places lists & details, fetching places' media.*
+*Places module provides an interface for places searching, fetching places lists & details, fetching places' media.*
 
 See [places module api-doc](http://docs.sygictravelapi.com/android-sdk/master/com.sygic.travel.sdk.places.facade/-places-facade/index.html).
 
@@ -41,4 +41,4 @@ sdk.placesFacade.getPlaces(placeQuery)
 
 Detailed place constains a main media, but we also provide additional media. They may be retreieved by [getPlaceMedia()](http://docs.sygictravelapi.com/android-sdk/master/com.sygic.travel.sdk.places.facade/-places-facade/get-place-media.html) call.
 
-Please note you have to properly attibute each medium - the needed data are returned in the `Medium` entity.
+Please note you have to properly attribute each medium - the needed data are returned in the `Medium` entity.
