@@ -1,15 +1,16 @@
-**Sygic Travel SDK** provides access to Sygic Travel API & data. The whole Sdk is divided into seperate modules; the modules as partially connected, but you may use only some of them. Sdk provides the following modules:
+**Sygic Travel SDK** provides access to Sygic Travel API & data. The whole Sdk is divided into separate modules. The modules as partially connected, but you may use only some of them. Sdk provides the following modules:
 
-- [Places module](Places): provides an inerface for places searching, fetching places lists & details, fetching places' media;
-- [Session module](Session): allows managing a session for handling user-data;
+- [Places module](Places): provides an interface for places searching, fetching places lists & details, fetching place's media;
+- [Session module](Session): allows managing a session for handling user data;
 - [Trips module](Trips): provides interface for creating & managing user trips;
 - [Favorites module](Favorites): manages user favorite places;
 - [Synchronization module](Synchronization): allows server synchronization of user data;
 - [Directions module](Directions): interface for fetching navigation data between places;
 - [Events module](Events): central place for Sdk's internal events handling;
+- [Tours module](Tours): provides an interface for tours searching, fetching tours lists;
 
-For further details see [SDK API documentation](http://docs.sygictravelapi.com/android-sdk/master).
-You may also check the [JSON API documentation](http://docs.sygictravelapi.com/).
+For further details see [SDK Reference Documentation](http://docs.sygictravelapi.com/android-sdk/master).
+You may also check the [JSON API Documentation](http://docs.sygictravelapi.com/).
 
 ## Installation
 
@@ -23,7 +24,7 @@ dependencies {
 
 Sdk artifacts are available on jCenter, add `jcenter()` to your repositories.
 
-Initialize an Sdk instance in your dependency injection container or directly in your Application. You have to obtain a Client Id and API key, contact us at https://travel.sygic.com/b2b/api-key.
+Initialize an Sdk instance in your dependency injection container or directly in your Application. You have to obtain a Client Id and API key, contact us at https://travel.sygic.com/b2b/api-key. In case you want to use only [Places module](Places) the API key is sufficient.
 
 ```kotlin
 val sdk = Sdk(
