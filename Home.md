@@ -53,7 +53,7 @@ suspend fun getPlaces(): List<Place> {
 		val placesQuery = PlacesQuery()
 		placesQuery.levels = listOf(Level.POI)
 		placesQuery.categories = listOf(Category.SIGHTSEEING)
-		placesQuery.parents = listof("city:1")
+		placesQuery.parentIds = listof("city:1")
 		placesQuery.limit = 10
 
 		sdk.placesFacade.getPlaces(placeQuery)
@@ -70,7 +70,7 @@ Single.fromCallable(new Callable<List<Place>>() {
 			PlacesQuery placeQuery = new PlacesQuery();
 			placeQuery.setLevels(Collections.singletonList(Level.POI));
 			placeQuery.setCategories(Collections.singletonList(Category.SIGHTSEEING));
-			placeQuery.setParents(Collections.singletonList("city:1"));
+			placeQuery.setParentIds(Collections.singletonList("city:1"));
 			placeQuery.setLimit(10);
 
 			return sdk.getPlacesFacade().getPlaces(placeQuery);

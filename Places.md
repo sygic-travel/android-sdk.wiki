@@ -14,7 +14,7 @@ Most of the APIs return the `Place` instance, which holds only the place basics.
 
 The major filters are:
 
-- parents: filter place that are children of other places (destinations); use parents' ids;
+- parentIds: filter place that are children of other places (destinations); use parents' ids;
 - levels: filter places of certain "size", see [available levels](http://docs.sygictravelapi.com/android-sdk/master/com.sygic.travel.sdk.places.model/-level/index.html);
 - categories: filter palces of certain purpose, see [available categories](http://docs.sygictravelapi.com/android-sdk/master/com.sygic.travel.sdk.places.model/-category/index.html);
 - bounds / mapTiles: filter places in specific area defined by bounding box or map tiles;
@@ -31,7 +31,7 @@ You may also modify the result by:
 val placesQuery = PlacesQuery()
 placesQuery.levels = listOf(Level.POI)
 placesQuery.categories = listOf(Category.SIGHTSEEING)
-placesQuery.parents = listof("city:1")
+placesQuery.parentIds = listof("city:1")
 placesQuery.limit = 10
 
 sdk.placesFacade.getPlaces(placeQuery)
