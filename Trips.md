@@ -22,6 +22,14 @@ sdk.trips.saveTrip(trip)
 
 `TripDayItem` instance itself does not load place entities, only contains their IDs.
 
+Trip entities itself do not contain Place entities, only place ids. You may easily fetch related places:
+
+```kotlin
+val trip = sdk.trips.getTrip(tripId) ?: return
+val placeIds = trip.getPlaceIds()
+val places = sdk.places.getPlacesDetailed(placesIds.toList())
+```
+
 ## Trips' State
 
-Trip may be soft-deleted by setting `isDeleted` property. Hard-deleting trips is done through emptying trash - calling `emptyTripTrash()` will remove all soft-deleted trips on the server.
+Trip may be soft-deleted by setting `isDeleted` property. Hard-deleting trips is done through emptying trash - calling `emptyTripTrash()` will remove all soft-deleted trips on the server and consequently in the Sdk.d
