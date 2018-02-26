@@ -22,24 +22,24 @@ You may create a user session by multiple methods.
 
 ### JWT Token
 
-This method uses standarzided [JWT specification](https://jwt.io/). It's your responsibility to authenticate an user & validate his identity. After a successful authentication, your server will use the `clientSercret` to generate a JWT token and encrypt your's internal `userId` into the JWT token. The `userId` is connected directly to your B2B client id and will not be available for any other B2B clients.
+This method uses standardized [JWT specification](https://jwt.io/). It's your responsibility to authenticate a user & validate his identity. After a successful authentication, your server will use the `clientSercret` to generate a JWT token and encrypt your internal `userId` into the JWT token. The `userId` is connected directly to your B2B client ID and will not be available for any other B2B client.
 
 To generate a JWT token use the following configuration:
 
 - `{"alg": "HS256","typ": "JWT"}`;
-- JSON `{"external_user_id":1234}` as a payload where the `1234` will be replaced with an user id;
-- your `clientSercret` as secret;
+- JSON `{"external_user_id":1234}` as a payload where the `1234` will be replaced with a user ID;
+- your `clientSecret` as secret;
 
 ```kotlin
 val jwtToken = fetchJwtTokenFromYourServer()
 val result = sdk.sessionFacade.signInWithJwtToken(jwtToken)
 ```
 
-You must not generate JWT token on client side, `clientSecret` is unprotected on the client side and the attacker may then easily log in to your users' accounts on Sygic Travel.
+You must not generate JWT token on the client's side, `clientSecret` is unprotected on the client's side and the attacker may then easily log into your users' accounts on Sygic Travel.
 
 ### Google Id Token
 
-This method uses Google's user session. To use this method, you have to request "id token" during user authentication through Google, as documented in [Authenticate with a backend server](https://developers.google.com/identity/sign-in/android/backend-auth). Then pass the id token to the Sygic Travel Sdk.
+This method uses Google's user session. To use this method, you have to request "id token" during user authentication through Google, as documented in [Authenticate with a backend server](https://developers.google.com/identity/sign-in/android/backend-auth). Then pass the id token to the Sygic Travel SDK.
 
 ```kotlin
 val idToken = getTokenFromGoogleSignInAccount()
@@ -57,7 +57,7 @@ val result = sdk.sessionFacade.signInWithFacebookAccessToken(accessToken)
 
 ### Device Id (Anonymous Session)
 
-Sign in with device id provides an anonymous session that have a full session behavior, e.g. synchronization and storage of user data. This may be used for user's future sign in/up. Before signing in with the user's account you will have to sign out the anonymous session, then after signing in the previous anonymous session will be automatically merged into the new signed session.
+Sign in with device id provides an anonymous session that has a full session behavior, e.g. synchronization and storage of user data. This may be used for user's future sign in/up. Before signing in with the user's account you will have to sign out the anonymous session, then after signing in the previous anonymous session will be automatically merged into the new signed session.
 
 ```kotlin
 val result = sdk.sessionFacade.signInWithDeviceId()
@@ -65,7 +65,7 @@ val result = sdk.sessionFacade.signInWithDeviceId()
 
 ### Credentials Accounts
 
-You may also use credentials accounts - accounts with an "email" and "password". This is not a recommended method. Sdk provides appropriate API: `signInWithCredentials()`, `register()`, alternatively a `resetPassword()` method for sending an email to the user with reset-password link.
+You may also use credentials accounts - accounts with an "email" and "password". This is not a recommended method. SDK provides appropriate API: `signInWithCredentials()`, `register()`, alternatively a `resetPassword()` method for sending an email to the user with reset-password link.
 
 ```kotlin
 val registrationResult = sdk.sessionFacade.register(email, password, name)
