@@ -1,13 +1,13 @@
-**Sygic Travel SDK** provides access to Sygic Travel API & data. The whole Sdk is divided into separate modules. The modules as partially connected, but you may use only some of them. Sdk provides the following modules:
+**Sygic Travel SDK** provides access to Sygic Travel API & data. The whole SDK is divided into separate modules. These modules are partially connected but you may choose to use only some of them. SDK provides the following modules:
 
-- [Places module](Places): provides an interface for places searching, fetching places lists & details, fetching place's media;
+- [Places module](Places): provides an interface for searching places, fetching lists & details of places, fetching places' media;
 - [Session module](Session): allows managing a session for handling user data;
 - [Trips module](Trips): provides interface for creating & managing user trips;
-- [Favorites module](Favorites): manages user favorite places;
+- [Favorites module](Favorites): manages user's favorite places;
 - [Synchronization module](Synchronization): allows server synchronization of user data;
 - [Directions module](Directions): interface for fetching navigation data between places;
-- [Events module](Events): central place for Sdk's internal events handling;
-- [Tours module](Tours): provides an interface for tours searching, fetching tours lists;
+- [Events module](Events): central place for SDK's internal events handling;
+- [Tours module](Tours): provides an interface for searching tours, fetching lists of tours;
 
 For further details see [SDK Reference Documentation](http://docs.sygictravelapi.com/android-sdk/master).
 You may also check the [JSON API Documentation](http://docs.sygictravelapi.com/).
@@ -22,9 +22,9 @@ dependencies {
 }
 ```
 
-Sdk artifacts are available on jCenter, add `jcenter()` to your repositories.
+SDK artifacts are available on jCenter, add `jcenter()` to your repositories.
 
-Initialize an Sdk instance in your dependency injection container or directly in your Application. You have to obtain an API key and a Client Id, contact us at https://travel.sygic.com/b2b/api-key. In case you want to use only [Places module](Places) the API key is sufficient. Most of the modules require also the Client Id, see the specific modules.
+Initialize an SDK instance in your dependency injection container or directly in your Application. You need to obtain an API key and a Client ID, contact us at https://travel.sygic.com/b2b/api-key. In case you want to use only [Places module](Places) API key is sufficient. Most of the modules require also Client ID, see the specific modules.
 
 ```kotlin
 val sdk = Sdk(
@@ -41,9 +41,9 @@ val sdk = Sdk(
 
 ## Usage
 
-**All Sdk calls are synchronous and must be called from a background thread.**
+**All SDK calls are synchronous and must be called from a background thread.**
 
-To ease the implementation, you may use any tool you like/already use in your application. The best approach is use Kotlin language and coroutines; though, SDK can be of course used from Java as showed in the following examples with Rx Java. We provide two basic examples for the start, the all other examples use Kotlin only.
+To ease the implementation, you may use any tool you like/already use in your application. The best approach is to use Kotlin language and coroutines; however, SDK can, of course, be used from Java as shown in the following examples with Rx Java. We provide two basic examples for the start, all of the other examples use only Kotlin.
 
 *Kotlin example:*
 
@@ -88,4 +88,4 @@ Single.fromCallable(new Callable<List<Place>>() {
 
 ### Error handling
 
-Errors are propagated as exceptions, the best is way is to try/catch for runtime exceptions.
+Errors are propagated as exceptions, the best way is to try/catch for runtime exceptions.
