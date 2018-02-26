@@ -32,4 +32,4 @@ val places = sdk.places.getPlacesDetailed(placesIds.toList())
 
 ## Trips' State
 
-Trip may be soft-deleted by setting `isDeleted` property. Hard-deleting of trips is done through emptying trash - calling `emptyTripTrash()` will remove all soft-deleted trips on the server and consequently in the SDK.d
+Trip may be soft-deleted by setting `isDeleted` property. Hard-deleting of trips is done through emptying trash - calling `emptyTripTrash()` will remove all soft-deleted trips on the server and consequently in the SDK.
