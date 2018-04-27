@@ -88,4 +88,4 @@ Single.fromCallable(new Callable<List<Place>>() {
 
 ### Error handling
 
-Errors are propagated as exceptions, the best way is to try/catch for runtime exceptions.
+Errors are propagated as exceptions, the best way is to try/catch for runtime exceptions. We recommend catching mainly `java.lang.IOException` for general networking issues and `retrofit2.HttpException` for specific HTTP error states.
