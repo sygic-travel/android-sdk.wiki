@@ -11,4 +11,5 @@ sdk.favorites.addToFavorites(place.id)
 sdk.favorites.removeFromFavorites(place.id)
 
 sdk.favorites.getFavoritesPlaceIds() // returns List<String>
+sdk.favorites.isPlaceFavorite(place.id) // returns Boolean
 ```
