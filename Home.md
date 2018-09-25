@@ -1,6 +1,6 @@
 **Sygic Travel SDK** provides access to Sygic Travel API & data. The whole SDK is divided into separate modules. These modules are partially connected but you may choose to use only some of them. SDK provides the following modules:
 
-- [Places module](Places): provides an interface for searching places, fetching lists & details of places, fetching places' media;
+- [Places module](Places): provides an interface for searching places, fetching lists & details of places, fetching places' media & reviews;
 - [Session module](Session): allows managing a session for handling user data;
 - [Trips module](Trips): provides interface for creating & managing user trips;
 - [Favorites module](Favorites): manages user's favorite places;
