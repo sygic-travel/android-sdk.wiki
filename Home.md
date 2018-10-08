@@ -39,6 +39,11 @@ val sdk = Sdk(
 ```
 
 
+### User Data
+
+Some modules work with user-data. To correctly setup SDK to work with user data, you have to configure `clientId` and sign in/up your user through Session module to have a valid session. If you don't need user-data facing modules, you may let the clinetId be a `null`.
+
+
 ## Usage
 
 **All SDK calls are synchronous and must be called from a background thread.**
