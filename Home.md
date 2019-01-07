@@ -18,7 +18,7 @@ First, add an implementation dependency to your `build.gradle` file. Check the [
 
 ```
 dependencies {
-	implementation 'com.sygic.travel:sdk:2.0.0-beta-1'
+	implementation 'com.sygic.travel:sdk:2.0.0-rc-1'
 }
 ```
 
