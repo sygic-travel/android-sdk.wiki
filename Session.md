@@ -27,7 +27,7 @@ This method uses standardized [JWT specification](https://jwt.io/). It's your re
 To generate a JWT token use the following configuration:
 
 - `{"alg": "HS256","typ": "JWT"}`;
-- JSON `{"external_user_id":"1234"}` as a payload where the `"1234"` will be replaced with your user ID, the is has to be a string;
+- JSON `{"external_user_id":"1234"}` as a payload where the `"1234"` will be replaced with your user ID, the id has to be a string;
 - your `clientSecret` as secret (provided client secret is not base64 encoded in context of JWT algorithm);
 
 ```kotlin
